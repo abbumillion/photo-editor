@@ -1,0 +1,13 @@
+/* Light theme */
+.root {
+    -fx-base: #ffffff;
+    -fx-background: white;
+    -fx-control-inner-background: white;
+    -fx-text-fill: #222222;
+}
+
+.label { -fx-text-fill: #222222; }
+
+.button { -fx-background-color: #e0e0e0; }
+
+.progress-bar { -fx-accent: #2a7ae2; }

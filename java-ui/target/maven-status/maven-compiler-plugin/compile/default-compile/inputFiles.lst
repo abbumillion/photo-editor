@@ -1,0 +1,11 @@
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/engine/ProcessingParameters.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/App.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/engine/FXImageConverter.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/engine/NativeImageProcessor.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/engine/ImageProcessor.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/filters/SepiaFilter.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/filters/GrayscaleFilter.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/engine/ImageBuffer.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/ui/MainController.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/filters/InvertFilter.java
+/home/m/projects/photo-editor/java-ui/src/main/java/com/photoeditor/filters/ImageFilter.java

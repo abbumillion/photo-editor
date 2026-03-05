@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <mkdir dir="/home/m/projects/photo-editor/java-ui/target/native" />
+    <copy todir="/home/m/projects/photo-editor/java-ui/target/native" failonerror="false">
+      <fileset dir="/home/m/projects/photo-editor/java-ui/native">
+        <include name="libimageproc.*" />
+        <include name="rawdecode*" />
+      </fileset>
+    </copy>
+  </target>
+</project>

@@ -1,0 +1,13 @@
+/* Dark theme */
+.root {
+    -fx-base: #2b2b2b;
+    -fx-background: #2b2b2b;
+    -fx-control-inner-background: #3a3a3a;
+    -fx-text-fill: #f0f0f0;
+}
+
+.label { -fx-text-fill: #f0f0f0; }
+
+.button { -fx-background-color: #444444; }
+
+.progress-bar { -fx-accent: #ffb86b; }
